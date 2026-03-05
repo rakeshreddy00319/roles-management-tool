@@ -124,6 +124,22 @@ resource containerApp 'Microsoft.App/containerApps@2024-03-01' = {
               name: 'MCP_ENTRY'
               value: 'deployed_mcp'
             }
+            {
+              name: 'SQL_SERVER'
+              value: 'roles-server.database.windows.net'
+            }
+            {
+              name: 'SQL_DATABASE'
+              value: 'roles-database'
+            }
+            {
+              name: 'SQL_USER'
+              value: 'devadmin'
+            }
+            {
+              name: 'SQL_PASSWORD'
+              value: 'Hello@2026'
+            }
           ]
         }
       ]
